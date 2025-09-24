@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Team Cards - Dummy Profiles</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      .display{
+        display: none;
+      }
+      /* small extra polish */
+      .card-hover:hover {
+        transform: translateY(-6px) scale(1.01);
+      }
+    </style>
+  </head>
+  <body class="bg-slate-50 text-slate-800 antialiased">
+    <main class="max-w-6xl mx-auto p-6">
+      <header class="mb-6">
+        <h1 class="text-3xl font-extrabold mb-2">Team Profiles</h1>
+
+        <!-- Search Bar -->
+        <div class="flex justify-center gap-2">
+          <input
+            type="text"
+            id="search"
+            autocomplete="off"
+            placeholder="Search users..."
+            class="w-full max-w-md px-4 py-2 border border-slate-300 rounded-xl shadow-sm focus:ring-2 focus:ring-indigo-500 focus:outline-none"
+          />
+          <button
+            class="px-4 py-2 bg-indigo-600 text-white rounded-xl shadow hover:bg-indigo-700 transition"
+          >
+            Search
+          </button>
+        </div>
+      </header>
+
+      <section
+        class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6"
+      >
+        <!-- Card 1 -->
+        <article
+          class="bg-white rounded-2xl shadow-md p-5 flex flex-col items-center text-center card-hover transition-transform duration-200"
+        >
+          <img
+            class="w-28 h-28 rounded-full object-cover mb-4"
+            src="https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?w=600&auto=format&fit=crop&q=60"
+            alt="Profile image 1"
+          />
+          <h3 class="font-semibold text-lg">Amina Rahman</h3>
+          <p class="role text-sm text-indigo-600">Product Designer</p>
+          <p class="mt-3 text-sm text-slate-600">
+            Loves making interfaces that are simple and joyful. Coffee-fueled
+            prototyper and sketch hoarder.
+          </p>
+        </article>
+
+        <!-- Card 2 -->
+        <article
+          class="bg-white rounded-2xl shadow-md p-5 flex flex-col items-center text-center card-hover transition-transform duration-200"
+        >
+          <img
+            class="w-28 h-28 rounded-full object-cover mb-4"
+            src="https://images.unsplash.com/photo-1506277886164-e25aa3f4ef7f?w=600&auto=format&fit=crop&q=60"
+            alt="Profile image 2"
+          />
+          <h3 class="font-semibold text-lg">Rafiq Khan</h3>
+          <p class="role text-sm text-indigo-600">Frontend Dev</p>
+          <p class="mt-3 text-sm text-slate-600">
+            JS nerd who lives for animating pixels. Builds fast, accessible UIs
+            and messy code playgrounds.
+          </p>
+        </article>
+
+        <!-- Card 3 -->
+        <article
+          class="bg-white rounded-2xl shadow-md p-5 flex flex-col items-center text-center card-hover transition-transform duration-200"
+        >
+          <img
+            class="w-28 h-28 rounded-full object-cover mb-4"
+            src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=600&auto=format&fit=crop&q=60"
+            alt="Profile image 3"
+          />
+          <h3 class="font-semibold text-lg">Maya Sultana</h3>
+          <p class="role text-sm text-indigo-600">Backend Engineer</p>
+          <p class="mt-3 text-sm text-slate-600">
+            API lover. Writes clean server code and designs DB schemas that
+            actually make sense.
+          </p>
+        </article>
+
+        <!-- Card 4 -->
+        <article
+          class="bg-white rounded-2xl shadow-md p-5 flex flex-col items-center text-center card-hover transition-transform duration-200"
+        >
+          <img
+            class="w-28 h-28 rounded-full object-cover mb-4"
+            src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=600&auto=format&fit=crop&q=60"
+            alt="Profile image 4"
+          />
+          <h3 class="font-semibold text-lg">Zaid Noor</h3>
+          <p class="role text-sm text-indigo-600">Data Scientist</p>
+          <p class="mt-3 text-sm text-slate-600">
+            Turns messy data into stories. Kaggle dabbling and pandas
+            enthusiast.
+          </p>
+        </article>
+
+        <!-- Card 5 -->
+        <article
+          class="bg-white rounded-2xl shadow-md p-5 flex flex-col items-center text-center card-hover transition-transform duration-200"
+        >
+          <img
+            class="w-28 h-28 rounded-full object-cover mb-4"
+            src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?w=600&auto=format&fit=crop&q=60"
+            alt="Profile image 5"
+          />
+          <h3 class="font-semibold text-lg">Sofia Karim</h3>
+          <p class="role text-sm text-indigo-600">QA Engineer</p>
+          <p class="mt-3 text-sm text-slate-600">
+            Breaks things on purpose so users don't. Obsessed with test
+            automation and edge cases.
+          </p>
+        </article>
+
+        <!-- Card 6 -->
+        <article
+          class="bg-white rounded-2xl shadow-md p-5 flex flex-col items-center text-center card-hover transition-transform duration-200"
+        >
+          <img
+            class="w-28 h-28 rounded-full object-cover mb-4"
+            src="https://images.unsplash.com/photo-1501196354995-cbb51c65aaea?w=600&auto=format&fit=crop&q=60"
+            alt="Profile image 6"
+          />
+          <h3 class="font-semibold text-lg">Imran Hossain</h3>
+          <p class="role text-sm text-indigo-600">DevOps</p>
+          <p class="mt-3 text-sm text-slate-600">
+            Automates infra and loves uptime graphs. VPS hoarder and shell
+            wizard.
+          </p>
+        </article>
+
+        <!-- Card 7 -->
+        <article
+          class="bg-white rounded-2xl shadow-md p-5 flex flex-col items-center text-center card-hover transition-transform duration-200"
+        >
+          <img
+            class="w-28 h-28 rounded-full object-cover mb-4"
+            src="https://images.unsplash.com/photo-1517841905240-472988babdf9?w=600&auto=format&fit=crop&q=60"
+            alt="Profile image 7"
+          />
+          <h3 class="font-semibold text-lg">Nadia Chowdhury</h3>
+          <p class="role text-sm text-indigo-600">Content Writer</p>
+          <p class="mt-3 text-sm text-slate-600">
+            Makes words that convert. Loves microcopy and long-form explainers.
+          </p>
+        </article>
+
+        <!-- Card 8 -->
+        <article
+          class="bg-white rounded-2xl shadow-md p-5 flex flex-col items-center text-center card-hover transition-transform duration-200"
+        >
+          <img
+            class="w-28 h-28 rounded-full object-cover mb-4"
+            src="https://images.unsplash.com/photo-1488161628813-04466f872be2?w=600&auto=format&fit=crop&q=60"
+            alt="Profile image 8"
+          />
+          <h3 class="font-semibold text-lg">Arif Patel</h3>
+          <p class="role text-sm text-indigo-600">Mobile Developer</p>
+          <p class="mt-3 text-sm text-slate-600">
+            Builds buttery-smooth apps. Android by day, tinkerer by night.
+          </p>
+        </article>
+
+        <!-- Card 9 -->
+        <article
+          class="bg-white rounded-2xl shadow-md p-5 flex flex-col items-center text-center card-hover transition-transform duration-200"
+        >
+          <img
+            class="w-28 h-28 rounded-full object-cover mb-4"
+            src="https://images.unsplash.com/photo-1479936343636-73cdc5aae0c3?w=600&auto=format&fit=crop&q=60"
+            alt="Profile image 9"
+          />
+          <h3 class="font-semibold text-lg">Lina Ahmed</h3>
+          <p class="role text-sm text-indigo-600">UX Researcher</p>
+          <p class="mt-3 text-sm text-slate-600">
+            Obsessed with talking to users and uncovering real problems.
+            Prototype fan.
+          </p>
+        </article>
+
+        <!-- Card 10 -->
+        <article
+          class="bg-white rounded-2xl shadow-md p-5 flex flex-col items-center text-center card-hover transition-transform duration-200"
+        >
+          <img
+            class="w-28 h-28 rounded-full object-cover mb-4"
+            src="https://images.unsplash.com/photo-1522556189639-b150ed9c4330?w=600&auto=format&fit=crop&q=60"
+            alt="Profile image 10"
+          />
+          <h3 class="font-semibold text-lg">Omar Faisal</h3>
+          <p class="role text-sm text-indigo-600">Fullstack Engineer</p>
+          <p class="mt-3 text-sm text-slate-600">
+            Ships features end-to-end. Likes clean APIs and neat UI transitions.
+          </p>
+        </article>
+
+        <!-- Card 11 -->
+        <article
+          class="bg-white rounded-2xl shadow-md p-5 flex flex-col items-center text-center card-hover transition-transform duration-200"
+        >
+          <img
+            class="w-28 h-28 rounded-full object-cover mb-4"
+            src="https://images.unsplash.com/photo-1580489944761-15a19d654956?w=600&auto=format&fit=crop&q=60"
+            alt="Profile image 11"
+          />
+          <h3 class="font-semibold text-lg">Tania Rani</h3>
+          <p class="role text-sm text-indigo-600">Project Manager</p>
+          <p class="mt-3 text-sm text-slate-600">
+            Keeps the trains running. Agile fan and meeting wrangler.
+          </p>
+        </article>
+
+        <!-- Card 12 -->
+        <article
+          class="bg-white rounded-2xl shadow-md p-5 flex flex-col items-center text-center card-hover transition-transform duration-200"
+        >
+          <img
+            class="w-28 h-28 rounded-full object-cover mb-4"
+            src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=600&auto=format&fit=crop&q=60"
+            alt="Profile image 12"
+          />
+          <h3 class="font-semibold text-lg">Rana Mir</h3>
+          <p class="role text-sm text-indigo-600">Security Analyst</p>
+          <p class="mt-3 text-sm text-slate-600">
+            Finds vulnerabilities before attackers do. Loves CTFs and threat
+            hunting.
+          </p>
+        </article>
+      </section>
+
+      <footer class="mt-8 text-sm text-slate-500">
+        Tip: change the <code>?sig=</code> numbers in image URLs to get
+        different random faces.
+      </footer>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
